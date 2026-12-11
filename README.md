@@ -118,6 +118,6 @@ you share the folder.
   
 ## Author
 
-Michele Lissoni, LIRA, Observatoire de Paris (michele.lissoni@obspm)
+Michele Lissoni, LIRA, Observatoire de Paris (michele.lissoni@obspm.fr)
 
 The code was written using Claude Opus 5.5, an AI model by Anthropic, in December 2026.
